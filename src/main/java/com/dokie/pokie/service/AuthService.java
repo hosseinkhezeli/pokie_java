@@ -32,7 +32,7 @@ public class AuthService {
         String token = jwtUtil.generateToken(user.getEmail());
 
         // 4. Return response DTO
-        return new LoginResponseDTO(token);
+        return new LoginResponseDTO(token, user.getEmail(), user.getFullName());
     }
 
     public Long signup(SignUpRequestDTO dto) {

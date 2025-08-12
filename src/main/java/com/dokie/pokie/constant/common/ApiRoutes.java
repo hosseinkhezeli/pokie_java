@@ -12,7 +12,7 @@ public class ApiRoutes {
     public static final String USERS = BASE + "/user";
     public static final String SESSIONS = BASE + "/session";
     public static final String SESSION_BY_ID = "/{sessionId}";
-    public static final String JOIN_SESSIONS = "/{sessionId}/join/{userId}";
+    public static final String JOIN_SESSIONS = "/join";
 
     public static final String STORIES = BASE + "/story";
     public static final String STORY_BY_ID = "/{storyId}";

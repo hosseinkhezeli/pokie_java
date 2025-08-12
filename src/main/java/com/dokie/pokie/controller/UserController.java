@@ -3,12 +3,10 @@ package com.dokie.pokie.controller;
 
 import com.dokie.pokie.constant.common.ApiRoutes;
 import com.dokie.pokie.dto.common.ApiResponse;
-import com.dokie.pokie.dto.user.UserRequestDTO;
 import com.dokie.pokie.dto.user.UserResponseDTO;
 import com.dokie.pokie.exception.user.UserNotFoundException;
 import com.dokie.pokie.service.UserService;
 import lombok.RequiredArgsConstructor;
-import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
